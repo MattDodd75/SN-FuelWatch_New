@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b58a9af11b57d910716ddca7b04bcbb3" label="fw_raw_data" max_length="40" name="x_snc_fuelwatch_fw_raw_data" type="collection">
+        <element label="Longitude" max_length="40" name="longitude" type="float"/>
+        <element attributes="edge_encryption_enabled=true" label="Title" max_length="100" name="title" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Address" max_length="150" name="address" type="string"/>
+        <element label="Latitude" max_length="40" name="latitude" type="float"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" dynamic_default_value="df35f5d88784bd10ab93c38e0ebb35e2" label="Number" max_length="40" name="number" type="string" use_dynamic_default="true"/>
+        <element choice="1" label="Fuel Type" max_length="40" name="fuel_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Diesel" sequence="20" value="Diesel"/>
+                <element inactive_on_update="false" label="ULP" sequence="10" value="ULP"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Phone" max_length="40" name="phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Site Features" max_length="150" name="site_features" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Brand" max_length="40" name="brand" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Trading Name" max_length="40" name="trading_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Date" max_length="40" name="date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="250" name="description" type="string"/>
+        <element label="Price" max_length="40" name="price" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Location" max_length="100" name="location" type="string"/>
+    </element>
+</database>

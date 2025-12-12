@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metric_schedule">
+    <sys_metric_schedule action="INSERT_OR_UPDATE">
+        <description/>
+        <duration>1970-01-02 00:00:00</duration>
+        <name>1 Day @ 1 Minute period</name>
+        <period>1970-01-01 00:01:00</period>
+        <sys_class_name>sys_metric_schedule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2023-04-11 11:02:58</sys_created_on>
+        <sys_id>e40749471b422110b8afeb59b04bcb99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1 Day @ 1 Minute period</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sys_metric_schedule_e40749471b422110b8afeb59b04bcb99</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2023-04-11 11:02:58</sys_updated_on>
+    </sys_metric_schedule>
+</record_update>

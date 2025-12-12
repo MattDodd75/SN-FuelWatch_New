@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="cmn_map_page">
+    <cmn_map_page action="INSERT_OR_UPDATE">
+        <center_address>Gwelup, Perth, Western Australia</center_address>
+        <center_latitude>-31.8703893</center_latitude>
+        <center_longitude>115.7966712</center_longitude>
+        <controls_size>large</controls_size>
+        <coordinates_retrieved_on/>
+        <disable_map_controls/>
+        <disable_nav_bar>false</disable_nav_bar>
+        <filter/>
+        <initial_zoom>14</initial_zoom>
+        <name>x_snc_fuelwatch_Fuel Watch Map</name>
+        <overview>true</overview>
+        <refresh_on_zoom>true</refresh_on_zoom>
+        <roles/>
+        <script><![CDATA[var gr = new GlideRecord("x_snc_fuelwatch_fw_raw_data");
+//gr.addQuery('date','>', nowDateTime);
+//gr.addActiveQuery();
+gr.query();
+while (gr.next()) {
+	if(gr.latitude && gr.longitude){
+		var item = map.addItem(gr);
+		item.latitude = String(gr.latitude);
+		item.longitude = String(gr.longitude);
+		item.html = gr.price + " (" + gr.brand + ")";
+		item.dialog_title = gr.getDisplayValue();
+		item.icon = "http://maps.gstatic.com/mapfiles/ms2/micons/red.png";  
+		item.icon_width = "32";
+		item.icon_height = "32";
+	}
+}]]></script>
+        <show_device_location>true</show_device_location>
+        <suffix>Fuel Watch Map</suffix>
+        <sys_class_name>cmn_map_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2023-01-18 07:45:56</sys_created_on>
+        <sys_id>a2dd70d81ba4a110716ddca7b04bcb3b</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>x_snc_fuelwatch_Fuel Watch Map</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>cmn_map_page_a2dd70d81ba4a110716ddca7b04bcb3b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2023-01-18 09:04:36</sys_updated_on>
+        <type>normal</type>
+        <type_selection>buttons</type_selection>
+        <use_advanced_configuration>false</use_advanced_configuration>
+    </cmn_map_page>
+</record_update>

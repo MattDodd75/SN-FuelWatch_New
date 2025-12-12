@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_etl_definition">
+    <sys_rte_eb_etl_definition action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copy_empty_fields>true</copy_empty_fields>
+        <description/>
+        <name>Fuelwatch ETL Transformer</name>
+        <on_after_script><![CDATA[(function onAfter(source, target, importLog) {
+
+	// Add your on after code here
+
+})(source, target, importLog);]]></on_after_script>
+        <on_after_script_bool>false</on_after_script_bool>
+        <on_before_script><![CDATA[(function onBefore(source, target, importLog) {
+
+	// Add your on before code here
+
+})(source, target, importLog);]]></on_before_script>
+        <on_before_script_bool>false</on_before_script_bool>
+        <sys_class_name>sys_rte_eb_etl_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2023-01-18 01:52:16</sys_created_on>
+        <sys_id>59fc23001be86110716ddca7b04bcbe1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Fuelwatch ETL Transformer</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sys_rte_eb_etl_definition_59fc23001be86110716ddca7b04bcbe1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2023-01-18 01:52:16</sys_updated_on>
+    </sys_rte_eb_etl_definition>
+</record_update>

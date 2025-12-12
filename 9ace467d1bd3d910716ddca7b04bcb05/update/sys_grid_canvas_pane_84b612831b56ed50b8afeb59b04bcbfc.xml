@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_grid_canvas_pane">
+    <sys_grid_canvas_pane action="INSERT_OR_UPDATE">
+        <grid_canvas display_value="PA FuelWatch Overview - New Tab">631a488c1b202d54716ddca7b04bcb3e</grid_canvas>
+        <height>4</height>
+        <portal_widget display_value="Created 2023-04-24 11:06:46">f7a612831b56ed50b8afeb59b04bcbf9</portal_widget>
+        <posx>0</posx>
+        <posy>0</posy>
+        <sys_class_name>sys_grid_canvas_pane</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2023-04-24 03:06:46</sys_created_on>
+        <sys_id>84b612831b56ed50b8afeb59b04bcbfc</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>631a488c1b202d54716ddca7b04bcb3e</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sys_grid_canvas_pane_84b612831b56ed50b8afeb59b04bcbfc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-05-15 01:39:45</sys_updated_on>
+        <width>4</width>
+    </sys_grid_canvas_pane>
+</record_update>

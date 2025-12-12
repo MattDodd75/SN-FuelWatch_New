@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>Check to see which department the user is and and then find out who the manager of that department is.</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{"graph_api_version":"1.0.65","variables":{},"goals":{"primary":{"id":"primary","trigger":{"type":"primary"},"name":"primary","applicability":"","description":"","nodes":{"51d2f49e35144a6a95e1cf2fb444c590":{"id":"51d2f49e35144a6a95e1cf2fb444c590","stepType":"Start","name":"Start","greetingResponse":{"mode":"simple","value":""}},"d49be9a63b3041eab16e91ecbe071d91":{"id":"d49be9a63b3041eab16e91ecbe071d91","stepType":"TerminateGoal","name":"End","confirmationMessage":{"mode":"simple","value":""}}},"edges":[{"id":"eaa6d2614b184f42981eeacf65d1aa01","edgeType":"Edge","source":"51d2f49e35144a6a95e1cf2fb444c590","target":"d49be9a63b3041eab16e91ecbe071d91","sourcePort":"","targetPort":""}]}}}</graph>
+        <key_phrases>Find users department manager</key_phrases>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>llm</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>Find users department manager</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-05-22 03:48:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>9ba2a7f5879ac2d0eacba9380cbb35c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Find users department manager</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sys_cb_topic_9ba2a7f5879ac2d0eacba9380cbb35c1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-05-22 03:48:40</sys_updated_on>
+        <title/>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+        <variables/>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=9ba2a7f5879ac2d0eacba9380cbb35c1"/>
+    <sys_variable_value action="delete_multiple" query="document_key=9ba2a7f5879ac2d0eacba9380cbb35c1"/>
+</record_update>

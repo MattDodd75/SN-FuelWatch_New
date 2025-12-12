@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_address" label="ADDRESS" language="en" table="x_snc_fuelwatch_fw_historical_data">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_address</element>
+            <help/>
+            <hint/>
+            <label>ADDRESS</label>
+            <language>en</language>
+            <name>x_snc_fuelwatch_fw_historical_data</name>
+            <plural>ADDRESSs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2023-01-18 01:31:41</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>ADDRESS</sys_name>
+            <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_fuelwatch_fw_historical_data_u_address_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2023-01-18 01:31:41</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

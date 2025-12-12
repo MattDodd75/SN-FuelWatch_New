@@ -1,0 +1,1262 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>-1</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>fetch_prices</internal_name>
+        <label_cache>[{"name":"{{action.suburb}}","label":"action➛Suburb","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.day}}","label":"action➛Day","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[44697c9d-b49a-4b79-83ba-34ce6e97080d].response_body}}","label":"step➛Data Fetch - REST for RSS➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[b46f92b0-b934-44a2-bb9c-e68d0f3f69e7].channel}}","label":"step➛XML Parser➛channel","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Object","co_type_name":"FD8fc9f27d005bd910d334708a03b2279a","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","uiUniqueId":"bd053bfa-85bd-4f06-a3c3-2cfe2d96eb66"}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>xx Fetch Prices - not used</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>draft</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 03:52:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>44d52ebd1b97d910716ddca7b04bcb23</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>xx Fetch Prices - not used</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_44d52ebd1b97d910716ddca7b04bcb23</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-11 02:33:55</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=44d52ebd1b97d910716ddca7b04bcb23"/>
+    <sys_variable_value action="delete_multiple" query="document_key=44d52ebd1b97d910716ddca7b04bcb23"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>44d52ebd1b97d910716ddca7b04bcb23</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>53c922b91bd7d910716ddca7b04bcb2c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-11 02:33:53</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"a45d4613-7a55-444e-b057-866dfbfb2ad7\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"3\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">07c922b91bd7d910716ddca7b04bcb11</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>44d52ebd1b97d910716ddca7b04bcb23</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>9fc922b91bd7d910716ddca7b04bcb2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">5bc922b91bd7d910716ddca7b04bcb16</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=44d52ebd1b97d910716ddca7b04bcb23"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>fuelprices</field>
+        <id>44d52ebd1b97d910716ddca7b04bcb23</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:10:38</sys_created_on>
+        <sys_id>62c7b2f51b5bd910716ddca7b04bcb05</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:24:44</sys_updated_on>
+        <table>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</table>
+        <value>{{step[b46f92b0-b934-44a2-bb9c-e68d0f3f69e7].channel}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>44d52ebd1b97d910716ddca7b04bcb23</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>1fc922b91bd7d910716ddca7b04bcb2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <table>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>44d52ebd1b97d910716ddca7b04bcb23</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>5bc922b91bd7d910716ddca7b04bcb2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <table>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=44d52ebd1b97d910716ddca7b04bcb23^sys_idNOT IN0fc8aa751bd7d910716ddca7b04bcb8b,1fc8aa751bd7d910716ddca7b04bcbbc"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</action>
+        <cid>44697c9d-b49a-4b79-83ba-34ce6e97080d</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <inputs/>
+        <label>Data Fetch - REST for RSS</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="REST">07a762fb47222200b4fad7527c9a7129</step_type>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>0fc8aa751bd7d910716ddca7b04bcb8b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:31:08</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=0fc8aa751bd7d910716ddca7b04bcb8b"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>15</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>1bc8aa751bd7d910716ddca7b04bcbb8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>https://www.fuelwatch.wa.gov.au/</value>
+        <variable display_value="Base URL">a67a8ef03b23320057a4a2e334efc472</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>1fc8aa751bd7d910716ddca7b04bcbb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Honor Duplicate Query Params">58715a1c53f22010d3a8ddeeff7b1248</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>30</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:30</sys_created_on>
+        <sys_id>4fc9ee791bd7d910716ddca7b04bcbf9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:30</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[]}</value>
+        <variable display_value="Headers">371837f1c71003007b237f48cb9763b0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>53c8aa751bd7d910716ddca7b04bcbb9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:31:08</sys_updated_on>
+        <value>20</value>
+        <variable display_value="Connection Timeout">7a59009bc7522010820469467ec260c0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>13</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>57c8aa751bd7d910716ddca7b04bcbb8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>18409d8007482000dada43c0d1021e8f</value>
+        <variable display_value="Capabilities">c30a451d2f201300a09a839fb18c95b4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>93c8aa751bd7d910716ddca7b04bcbb8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>define_connection_inline</value>
+        <variable display_value="Connection">91e207d03b50030057a4a2e334efc4a0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>9fc8aa751bd7d910716ddca7b04bcbb8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>{}</value>
+        <variable display_value="Query Parameters">4328e2fb47222200b4fad7527c9a7164</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>d3c8aa751bd7d910716ddca7b04bcbb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Honor Duplicate Headers">15288f755bd24110ab933520b881c713</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>12</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>dbc8aa751bd7d910716ddca7b04bcbb8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f11ebf865f101300a09a2abd7f466652</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>0fc8aa751bd7d910716ddca7b04bcb8b</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>dfc8aa751bd7d910716ddca7b04bcbb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <value>fuelwatch/fuelWatchRSS?</value>
+        <variable display_value="Resource Path">3d090af03b23320057a4a2e334efc455</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=0fc8aa751bd7d910716ddca7b04bcb8b"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>dbc8aa751bd7d910716ddca7b04bcbb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>base_url</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>1bc8aa751bd7d910716ddca7b04bcbb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>capabilities</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>57c8aa751bd7d910716ddca7b04bcbb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>connection</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>93c8aa751bd7d910716ddca7b04bcbb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>connection_timeout</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>53c8aa751bd7d910716ddca7b04bcbb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>headers</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:30</sys_created_on>
+        <sys_id>c7c9ee791bd7d910716ddca7b04bcbf9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:30</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>honor_duplicate_headers</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>57c8aa751bd7d910716ddca7b04bcbb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>honor_duplicate_query_params</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>1fc8aa751bd7d910716ddca7b04bcbb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>query_params</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>9fc8aa751bd7d910716ddca7b04bcbb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value>{"type":"ADV_NV","value":[{"name":"Suburb","value":"{{action.suburb}}","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"Day","value":"{{action.day}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>resource_path</field>
+        <id>0fc8aa751bd7d910716ddca7b04bcb8b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>dfc8aa751bd7d910716ddca7b04bcbb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=0fc8aa751bd7d910716ddca7b04bcb8b"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=0fc8aa751bd7d910716ddca7b04bcb8b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0fc8aa751bd7d910716ddca7b04bcb8b"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</action>
+        <cid>b46f92b0-b934-44a2-bb9c-e68d0f3f69e7</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <inputs/>
+        <label>XML Parser</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="XML Parser">34371337773223007b2380733b106170</step_type>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>1fc8aa751bd7d910716ddca7b04bcbbc</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:24:44</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=1fc8aa751bd7d910716ddca7b04bcbbc"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>1fc8aa751bd7d910716ddca7b04bcbbc</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>8bc922b91bd7d910716ddca7b04bcb0e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:10:38</sys_updated_on>
+        <value>structured</value>
+        <variable display_value="Payload view">96e7d737773223007b2380733b1061d9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>1fc8aa751bd7d910716ddca7b04bcbbc</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>9fc8aa751bd7d910716ddca7b04bcbc2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:19:25</sys_updated_on>
+        <value>{"name":"channel","children":[{"name":"title","children":[],"type":"string","xpath":"/channel/title","previewValue":"FuelWatch Prices For Gwelup"},{"name":"ttl","children":[],"type":"string","xpath":"/channel/ttl","previewValue":"720"},{"name":"link","children":[],"type":"string","xpath":"/channel/link","previewValue":"https://www.fuelwatch.wa.gov.au"},{"name":"description","children":[],"type":"string","xpath":"/channel/description","previewValue":"22/11/2022 - Gwelup"},{"name":"language","children":[],"type":"string","xpath":"/channel/language","previewValue":"en-us"},{"name":"copyright","children":[],"type":"string","xpath":"/channel/copyright","previewValue":"Copyright 2005 FuelWatch. All Rights Reserved."},{"name":"lastBuildDate","children":[],"type":"string","xpath":"/channel/lastBuildDate","previewValue":"Tue Nov 22 12:05:30 AWST 2022Tue Nov 22 12:05:30 AWST 2022"},{"name":"image","children":[{"name":"url","children":[],"type":"string","xpath":"/channel/image/url","previewValue":"/fuelwatch/art/fuelwatch-logo.gif"},{"name":"title","children":[],"type":"string","xpath":"/channel/image/title","previewValue":"FuelWatch"},{"name":"link","children":[],"type":"string","xpath":"/channel/image/link","previewValue":"https://www.fuelwatch.wa.gov.au"}],"type":"object","xpath":"/channel/image","previewValue":""},{"name":"array_of_item","children":[{"name":"item","children":[{"name":"title","children":[],"type":"string","xpath":"/channel/item/title","previewValue":"169.9: Ampol Foodary Northlands"},{"name":"description","children":[],"type":"string","xpath":"/channel/item/description","previewValue":"Address: 391 Wanneroo Rd, BALCATTA, Phone: (08) 9349 0497, Open 24 hours"},{"name":"brand","children":[],"type":"string","xpath":"/channel/item/brand","previewValue":"Ampol"},{"name":"date","children":[],"type":"string","xpath":"/channel/item/date","previewValue":"2022-11-22"},{"name":"price","children":[],"type":"string","xpath":"/channel/item/price","previewValue":"169.9"},{"name":"trading-name","children":[],"type":"string","xpath":"/channel/item/trading-name","previewValue":"Ampol Foodary Northlands"},{"name":"location","children":[],"type":"string","xpath":"/channel/item/location","previewValue":"BALCATTA"},{"name":"address","children":[],"type":"string","xpath":"/channel/item/address","previewValue":"391 Wanneroo Rd"},{"name":"phone","children":[],"type":"string","xpath":"/channel/item/phone","previewValue":"(08) 9349 0497"},{"name":"latitude","children":[],"type":"string","xpath":"/channel/item/latitude","previewValue":"-31.872542"},{"name":"longitude","children":[],"type":"string","xpath":"/channel/item/longitude","previewValue":"115.830984"},{"name":"site-features","children":[],"type":"string","xpath":"/channel/item/site-features","previewValue":", Open 24 hours"}],"type":"object","xpath":"/channel/item","previewValue":""}],"type":"array.object","xpath":"/channel/item","previewValue":""}],"type":"object","xpath":"/channel","previewValue":""}</value>
+        <variable display_value="Target">13e1f5fd735b2300ab7931d7caf6a76b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>1fc8aa751bd7d910716ddca7b04bcbbc</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>c7c922b91bd7d910716ddca7b04bcb0e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:18:50</sys_updated_on>
+        <value>&lt;channel&gt;&lt;title&gt;FuelWatch Prices For Gwelup&lt;/title&gt;&lt;ttl&gt;720&lt;/ttl&gt;&lt;link&gt;https://www.fuelwatch.wa.gov.au&lt;/link&gt;&lt;description&gt;22/11/2022 - Gwelup&lt;/description&gt;&lt;language&gt;en-us&lt;/language&gt;&lt;copyright&gt;Copyright 2005 FuelWatch. All Rights Reserved.&lt;/copyright&gt;&lt;lastBuildDate&gt;Tue Nov 22 12:05:30 AWST 2022Tue Nov 22 12:05:30 AWST 2022&lt;/lastBuildDate&gt;&lt;image&gt;&lt;url&gt;/fuelwatch/art/fuelwatch-logo.gif&lt;/url&gt;&lt;title&gt;FuelWatch&lt;/title&gt;&lt;link&gt;https://www.fuelwatch.wa.gov.au&lt;/link&gt;&lt;/image&gt;&lt;item&gt;&lt;title&gt;169.9: Ampol Foodary Northlands&lt;/title&gt;&lt;description&gt;Address: 391 Wanneroo Rd, BALCATTA, Phone: (08) 9349 0497, Open 24 hours&lt;/description&gt;&lt;brand&gt;Ampol&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;169.9&lt;/price&gt;&lt;trading-name&gt;Ampol Foodary Northlands&lt;/trading-name&gt;&lt;location&gt;BALCATTA&lt;/location&gt;&lt;address&gt;391 Wanneroo Rd&lt;/address&gt;&lt;phone&gt;(08) 9349 0497&lt;/phone&gt;&lt;latitude&gt;-31.872542&lt;/latitude&gt;&lt;longitude&gt;115.830984&lt;/longitude&gt;&lt;site-features&gt;, Open 24 hours&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;171.9: Ampol Foodary Carine&lt;/title&gt;&lt;description&gt;Address: 510 Beach Rd, CARINE, Phone: (08) 9243 0206, Open Mon-Fri: 06:00-23:00, Sat: 06:00-23:00, Sun: 06:00-23:00&lt;/description&gt;&lt;brand&gt;Ampol&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;171.9&lt;/price&gt;&lt;trading-name&gt;Ampol Foodary Carine&lt;/trading-name&gt;&lt;location&gt;CARINE&lt;/location&gt;&lt;address&gt;510 Beach Rd&lt;/address&gt;&lt;phone&gt;(08) 9243 0206&lt;/phone&gt;&lt;latitude&gt;-31.846312&lt;/latitude&gt;&lt;longitude&gt;115.795363&lt;/longitude&gt;&lt;site-features&gt;, Open Mon-Fri: 06:00-23:00, Sat: 06:00-23:00, Sun: 06:00-23:00&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;173.9: 7-Eleven Balcatta&lt;/title&gt;&lt;description&gt;Address: 174 Balcatta Rd, BALCATTA, Phone: (08) 9240 2016, Open 24 hours&lt;/description&gt;&lt;brand&gt;7-Eleven&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;173.9&lt;/price&gt;&lt;trading-name&gt;7-Eleven Balcatta&lt;/trading-name&gt;&lt;location&gt;BALCATTA&lt;/location&gt;&lt;address&gt;174 Balcatta Rd&lt;/address&gt;&lt;phone&gt;(08) 9240 2016&lt;/phone&gt;&lt;latitude&gt;-31.860353&lt;/latitude&gt;&lt;longitude&gt;115.80964&lt;/longitude&gt;&lt;site-features&gt;, Open 24 hours&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;175.9: 7-Eleven Stirling&lt;/title&gt;&lt;description&gt;Address: 377 Wanneroo Rd, BALCATTA, Phone: 0456 473 570, Open 24 hours&lt;/description&gt;&lt;brand&gt;7-Eleven&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;175.9&lt;/price&gt;&lt;trading-name&gt;7-Eleven Stirling&lt;/trading-name&gt;&lt;location&gt;BALCATTA&lt;/location&gt;&lt;address&gt;377 Wanneroo Rd&lt;/address&gt;&lt;phone&gt;0456 473 570&lt;/phone&gt;&lt;latitude&gt;-31.8734&lt;/latitude&gt;&lt;longitude&gt;115.828839&lt;/longitude&gt;&lt;site-features&gt;, Open 24 hours&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;175.9: Ampol Foodary Karrinyup&lt;/title&gt;&lt;description&gt;Address: 490 Karrinyup Rd, GWELUP, Phone: (08) 9446 2488, Open 24 hours&lt;/description&gt;&lt;brand&gt;Ampol&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;175.9&lt;/price&gt;&lt;trading-name&gt;Ampol Foodary Karrinyup&lt;/trading-name&gt;&lt;location&gt;GWELUP&lt;/location&gt;&lt;address&gt;490 Karrinyup Rd&lt;/address&gt;&lt;phone&gt;(08) 9446 2488&lt;/phone&gt;&lt;latitude&gt;-31.882078&lt;/latitude&gt;&lt;longitude&gt;115.796245&lt;/longitude&gt;&lt;site-features&gt;, Open 24 hours&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;177.9: BP Nookenburra&lt;/title&gt;&lt;description&gt;Address: 386 Scarborough Beach Rd, INNALOO, Phone: (08) 9244 2322, Open 24 hours&lt;/description&gt;&lt;brand&gt;BP&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;177.9&lt;/price&gt;&lt;trading-name&gt;BP Nookenburra&lt;/trading-name&gt;&lt;location&gt;INNALOO&lt;/location&gt;&lt;address&gt;386 Scarborough Beach Rd&lt;/address&gt;&lt;phone&gt;(08) 9244 2322&lt;/phone&gt;&lt;latitude&gt;-31.902714&lt;/latitude&gt;&lt;longitude&gt;115.799177&lt;/longitude&gt;&lt;site-features&gt;, Open 24 hours&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;179.9: BP Balcatta&lt;/title&gt;&lt;description&gt;Address: 53 Erindale Rd, BALCATTA, Phone: (08) 9240 4110, Site features: Conditional Driveway Service, ATM Air Bottled AdBlue Bottled Gas Discount Voucher EFTPOS Fuel Cards Ice Restaurant Toilets Truck Friendly Water, Open 24 hours&lt;/description&gt;&lt;brand&gt;BP&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;179.9&lt;/price&gt;&lt;trading-name&gt;BP Balcatta&lt;/trading-name&gt;&lt;location&gt;BALCATTA&lt;/location&gt;&lt;address&gt;53 Erindale Rd&lt;/address&gt;&lt;phone&gt;(08) 9240 4110&lt;/phone&gt;&lt;latitude&gt;-31.865568&lt;/latitude&gt;&lt;longitude&gt;115.808055&lt;/longitude&gt;&lt;site-features&gt;Conditional Driveway Service, ATM Air Bottled AdBlue Bottled Gas Discount Voucher EFTPOS Fuel Cards Ice Restaurant Toilets Truck Friendly Water, Open 24 hours&lt;/site-features&gt;&lt;/item&gt;&lt;item&gt;&lt;title&gt;183.7: Puma Gwelup&lt;/title&gt;&lt;description&gt;Address: 1 Wishart St, GWELUP, Phone: (08) 9204 2357, Site features: Conditional Driveway Service, Open Mon-Fri: 05:00-22:00, Sat: 05:00-22:00, Sun: 05:00-22:00&lt;/description&gt;&lt;brand&gt;Puma&lt;/brand&gt;&lt;date&gt;2022-11-22&lt;/date&gt;&lt;price&gt;183.7&lt;/price&gt;&lt;trading-name&gt;Puma Gwelup&lt;/trading-name&gt;&lt;location&gt;GWELUP&lt;/location&gt;&lt;address&gt;1 Wishart St&lt;/address&gt;&lt;phone&gt;(08) 9204 2357&lt;/phone&gt;&lt;latitude&gt;-31.876337&lt;/latitude&gt;&lt;longitude&gt;115.79678&lt;/longitude&gt;&lt;site-features&gt;Conditional Driveway Service, Open Mon-Fri: 05:00-22:00, Sat: 05:00-22:00, Sun: 05:00-22:00&lt;/site-features&gt;&lt;/item&gt;&lt;/channel&gt;</value>
+        <variable display_value="Sample payload">48ff5bb7773223007b2380733b10612c</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_1fc8aa751bd7d910716ddca7b04bcbbc^id=1fc8aa751bd7d910716ddca7b04bcbbc"/>
+    <sys_element_mapping action="delete_multiple" query="id=1fc8aa751bd7d910716ddca7b04bcbbc"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>payload_view</field>
+        <id>1fc8aa751bd7d910716ddca7b04bcbbc</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>c7c922b91bd7d910716ddca7b04bcb0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_34371337773223007b2380733b106170</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sample_payload</field>
+        <id>1fc8aa751bd7d910716ddca7b04bcbbc</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>8bc922b91bd7d910716ddca7b04bcb0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_34371337773223007b2380733b106170</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>source_data</field>
+        <id>1fc8aa751bd7d910716ddca7b04bcbbc</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>5bc8aa751bd7d910716ddca7b04bcbc2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_34371337773223007b2380733b106170</table>
+        <value>{{fd_transform:a6f35a71-15cf-4dc2-8a12-9495f10a61e4}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>target_schema</field>
+        <id>1fc8aa751bd7d910716ddca7b04bcbbc</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>1fc8aa751bd7d910716ddca7b04bcbc2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_34371337773223007b2380733b106170</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=1fc8aa751bd7d910716ddca7b04bcbbc"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=1fc8aa751bd7d910716ddca7b04bcbbc^sys_idNOT INc3c9f27d1b5bd910716ddca7b04bcb9d"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FD0d0bfefdc35bd91012daa0d779dd9ba3</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>9ace467d1bd3d910716ddca7b04bcb05</scope_name>
+        <serialized_content>{"FlowDesigner:FD0d0bfefdc35bd91012daa0d779dd9ba3":{"image":{"link":"String","link.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"link\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"7dcddf85-276b-466a-9d93-b842b5c520cd\"}"},"title":"String","title.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"title\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5e94956a-c432-40a9-b828-bb2bcf945a23\"}"},"url":"String","url.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"url\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"634d7194-afca-41d0-bf94-e4d92e2a5109\"}"}},"image.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"image\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"211a742a-346c-4582-adae-75b8c824490e\"}"},"copyright":"String","copyright.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"copyright\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"97a87c3f-2ff5-4b12-bdc4-5d81e605698b\"}"},"lastBuildDate":"String","lastBuildDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"lastBuildDate\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"84f39bb9-0569-421c-9c51-de9f4864db40\"}"},"array_of_item":[{"$0_array_of_item":{"date":"String","date.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"date\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"77916175-5540-44a3-b754-6b3d1cde3fc2\"}"},"address":"String","address.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"address\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"b3be657c-68bb-4c91-8bb2-3b15acbf788e\"}"},"site-features":"String","site-features.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"site-features\",\"mandatory\":\"false\",\"order\":\"12\",\"max_length\":\"0\",\"uiUniqueId\":\"e4518d4d-6e98-4158-b4af-ab242d3152c5\"}"},"phone":"String","phone.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"phone\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"7aa26562-bf9f-44f9-a8a5-d647113fd1ad\"}"},"price":"String","price.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"price\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"b11d6e3b-31f3-4ff0-b65a-09a567584d13\"}"},"latitude":"String","latitude.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"latitude\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"03e78ffc-0a9e-40da-9233-78c2c692ddc2\"}"},"trading-name":"String","trading-name.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"trading-name\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"9b283a0a-b551-4732-8487-5ce28695866a\"}"},"description":"String","description.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"description\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"c1241061-f01e-41ee-aba0-29be07d7c3b3\"}"},"location":"String","location.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"location\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b57d7aa3-2cf5-488a-a97f-90549eb00d5e\"}"},"title":"String","title.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"title\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"d1e45842-3b6c-429a-8a52-950be28829f1\"}"},"brand":"String","brand.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"brand\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"e54a754b-8097-492c-a98e-5fad131fe4fe\"}"},"longitude":"String","longitude.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"longitude\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"70548e81-8007-4d16-8d82-70c753488f5c\"}"}}}],"array_of_item.$field_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"array_of_item\",\"mandatory\":\"false\",\"child_name\":\"item\",\"uiUniqueId\":\"aadfb5ef-2ac6-424c-a5bf-46625a1715ca\",\"uiTypeLabel\":\"Array.Object\",\"child_label\":\"item\",\"child_type_label\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"9\",\"max_length\":\"0\",\"child_uiUniqueId\":\"cc358db6-a2c0-488a-97ee-8b76ecaeaf38\"}"},"link":"String","link.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"link\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"e6fcf536-9321-4cc5-aa3e-e902a2b8e9b7\"}"},"description":"String","description.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"description\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"c12b6b58-be82-49e8-b799-b8875822c91c\"}"},"language":"String","language.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"language\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"45fcb675-ed58-4c59-a6c9-d024317057aa\"}"},"title":"String","title.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"title\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"d06751d0-ddaf-4a3a-87b3-99931a143da4\"}"},"ttl":"String","ttl.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ttl\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"d24ecc2e-2c4c-4383-ac80-b7012dbd6ba5\"}"}},"FlowDesigner:FD0d0bfefdc35bd91012daa0d779dd9ba3.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"channel\",\"mandatory\":\"false\",\"uiUniqueId\":\"f5e61edb-52f6-42ca-82ca-888f4d9d1859\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD0d0bfefdc35bd91012daa0d779dd9ba3\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:24:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>010bfefd1b5bd910716ddca7b04bcba4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-11 02:33:55</sys_updated_on>
+        <type>complex_object_schema</type>
+    </sys_complex_object>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>co_type_name=FD0d0bfefdc35bd91012daa0d779dd9ba3,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=f5e61edb-52f6-42ca-82ca-888f4d9d1859</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>channel</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>channel</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="XML Parser">1fc8aa751bd7d910716ddca7b04bcbbc</model>
+        <model_id>1fc8aa751bd7d910716ddca7b04bcbbc</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_1fc8aa751bd7d910716ddca7b04bcbbc</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:19:24</sys_created_on>
+        <sys_id>c3c9f27d1b5bd910716ddca7b04bcb9d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:24:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1fc8aa751bd7d910716ddca7b04bcbbc"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>channel</element>
+        <help/>
+        <hint/>
+        <label>channel</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_1fc8aa751bd7d910716ddca7b04bcbbc</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:19:24</sys_created_on>
+        <sys_id>07c9f27d1b5bd910716ddca7b04bcba1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:19:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=44d52ebd1b97d910716ddca7b04bcb23^sys_idNOT IN4fc8aa751bd7d910716ddca7b04bcb7f,c3c8aa751bd7d910716ddca7b04bcb86"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=fa6f7f43-df98-46d3-b09d-504c3e113f41</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>suburb</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Suburb</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</model>
+        <model_id>44d52ebd1b97d910716ddca7b04bcb23</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:08</sys_created_on>
+        <sys_id>4fc8aa751bd7d910716ddca7b04bcb7f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4fc8aa751bd7d910716ddca7b04bcb7f"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=db22a1f2-7e4c-420e-88ab-158950fb6d4c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>day</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Day</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</model>
+        <model_id>44d52ebd1b97d910716ddca7b04bcb23</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:08</sys_created_on>
+        <sys_id>c3c8aa751bd7d910716ddca7b04bcb86</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c3c8aa751bd7d910716ddca7b04bcb86"/>
+    <sys_hub_action_output action="delete_multiple" query="model=44d52ebd1b97d910716ddca7b04bcb23^sys_idNOT IN07c922b91bd7d910716ddca7b04bcb11,5bc922b91bd7d910716ddca7b04bcb16,62c772f51b5bd910716ddca7b04bcbf7"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=8726964f-cfe7-45c6-9f39-ed27c812c619</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</model>
+        <model_id>44d52ebd1b97d910716ddca7b04bcb23</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>07c922b91bd7d910716ddca7b04bcb11</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:10:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=07c922b91bd7d910716ddca7b04bcb11"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=07c922b91bd7d910716ddca7b04bcb11"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=17cf9a23-78f1-4ed5-8e48-41b6cec4cc0e,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</model>
+        <model_id>44d52ebd1b97d910716ddca7b04bcb23</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>5bc922b91bd7d910716ddca7b04bcb16</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-11 02:33:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5bc922b91bd7d910716ddca7b04bcb16"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5bc922b91bd7d910716ddca7b04bcb16"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=0d018e2a-d978-4f89-94ce-f2b86c44723d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>fuelprices</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>FuelPrices</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</model>
+        <model_id>44d52ebd1b97d910716ddca7b04bcb23</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:10:38</sys_created_on>
+        <sys_id>62c772f51b5bd910716ddca7b04bcbf7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:10:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=62c772f51b5bd910716ddca7b04bcbf7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=62c772f51b5bd910716ddca7b04bcbf7"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=44d52ebd1b97d910716ddca7b04bcb23^sys_idNOT IN13c922b91bd7d910716ddca7b04bcb2e,1bc922b91bd7d910716ddca7b04bcb2e,bea9be3d1b5bd910716ddca7b04bcb66"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>44d52ebd1b97d910716ddca7b04bcb23</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{step[44697c9d-b49a-4b79-83ba-34ce6e97080d].response_body}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>13c922b91bd7d910716ddca7b04bcb2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a6f35a71-15cf-4dc2-8a12-9495f10a61e4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>44d52ebd1b97d910716ddca7b04bcb23</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>a6f35a71-15cf-4dc2-8a12-9495f10a61e4</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>1bc922b91bd7d910716ddca7b04bcb2e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:18:51</sys_updated_on>
+        <transform_compositions>[{"id":"2931d0c0c313201027d44077d840dd45","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"string","label":"String","order":0,"attributes":{},"value":"&lt;channel&gt;","type":"string","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="starts_with">40883c520f032010406f3a3485767ec4</transform_definition_id>
+        <ui_id>be42e320-e626-4779-b081-8bf67e46da19</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>44d52ebd1b97d910716ddca7b04bcb23</attached_to>
+        <extra_info/>
+        <order>2</order>
+        <prescription/>
+        <source_ui_id>a6f35a71-15cf-4dc2-8a12-9495f10a61e4</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:18:51</sys_created_on>
+        <sys_id>bea9be3d1b5bd910716ddca7b04bcb66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:18:51</sys_updated_on>
+        <transform_compositions>[{"id":"0970d880c313201027d44077d840dd86","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"string","label":"String","order":0,"attributes":{},"value":"&lt;/channel&gt;","type":"string","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="ends_with">5c4c4480c313201027d44077d840dd66</transform_definition_id>
+        <ui_id>9206a860-3528-44d7-868c-f23dfabe7d06</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=44d52ebd1b97d910716ddca7b04bcb23^sys_idNOT INdfc8aa751bd7d910716ddca7b04bcbc5"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="xx Fetch Prices - not used">44d52ebd1b97d910716ddca7b04bcb23</action_type_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:09</sys_created_on>
+        <sys_id>dfc8aa751bd7d910716ddca7b04bcbc5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:09</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=dfc8aa751bd7d910716ddca7b04bcbc5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>suburb</element>
+        <help/>
+        <hint/>
+        <label>Suburb</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:08</sys_created_on>
+        <sys_id>07c8aa751bd7d910716ddca7b04bcb85</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>day</element>
+        <help/>
+        <hint/>
+        <label>Day</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:05:08</sys_created_on>
+        <sys_id>c3c8aa751bd7d910716ddca7b04bcb89</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:05:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_44d52ebd1b97d910716ddca7b04bcb23"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>fuelprices</element>
+        <help/>
+        <hint/>
+        <label>FuelPrices</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 05:10:38</sys_created_on>
+        <sys_id>2ec772f51b5bd910716ddca7b04bcbfb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 05:10:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>9bc922b91bd7d910716ddca7b04bcb15</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-22 04:09:31</sys_created_on>
+        <sys_id>d3c922b91bd7d910716ddca7b04bcb1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-22 04:09:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_44d52ebd1b97d910716ddca7b04bcb23"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=44d52ebd1b97d910716ddca7b04bcb23"/>
+</record_update>

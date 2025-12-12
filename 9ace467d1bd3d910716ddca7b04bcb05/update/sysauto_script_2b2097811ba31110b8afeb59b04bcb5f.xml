@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>70f22fb81bb25550b8afeb59b04bcbfc</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2022-12-02 09:17:28</run_start>
+        <run_time/>
+        <run_type>once</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[// Script to update finding definition type and relation contraint table
+
+function updateFindingDefTypeAndRelationConstraintTable() {
+    gs.info('Process Optimization: Beginning finding def update.');
+    var grFindingDef = new GlideRecord("promin_finding_def");
+    grFindingDef.addNullQuery("type");
+    grFindingDef.query();
+    grFindingDef.setValue("type", "PROCESS");
+    grFindingDef.autoSysFields(false);
+    grFindingDef.setWorkflow(false);
+    grFindingDef.updateMultiple();
+
+    var grFindingRule = new GlideRecord("promin_finding_md_rule");
+    grFindingRule.addQuery("finding_def.type", "PROCESS");
+    grFindingRule.addNullQuery("relation_constraint_table");
+    grFindingRule.query();
+    while (grFindingRule.next()) {
+        grFindingRule.relation_constraint_table = grFindingRule.finding_def.process_def.table;
+        grFindingRule.autoSysFields(false);
+        grFindingRule.setWorkflow(false);
+        grFindingRule.update();
+    }
+    gs.info('Process Optimization: Finished finding def type and relation constraint field update.');
+}
+updateFindingDefTypeAndRelationConstraintTable();]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-12-02 09:17:28</sys_created_on>
+        <sys_id>2b2097811ba31110b8afeb59b04bcb5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>70f22fb81bb25550b8afeb59b04bcbfc</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sysauto_script_2b2097811ba31110b8afeb59b04bcb5f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-12-02 09:17:28</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

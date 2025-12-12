@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_fuelwatch.FW_DataProcessing</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>FW_DataProcessing</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var FW_DataProcessing = Class.create();
+FW_DataProcessing.prototype = {
+    initialize: function() {},
+
+	fetchData: function(suburb, day) {
+        var r = new sn_ws.RESTMessageV2();
+        r.setHttpMethod('GET');
+		r.setEndpoint('https://www.fuelwatch.wa.gov.au/fuelwatch/fuelWatchRSS?Suburb=Gwelup&Day=tomorrow');
+        var response = r.execute();
+        var responseBody = response.getBody();
+        var httpStatus = response.getStatusCode();
+
+        //gs.info (responseBody)
+        var xmldoc = new XMLDocument2();
+		xmlDoc.parseXML(responseBody);
+		
+        var item1 = xmldoc.getFirstNode("/channel/item");
+        gs.info(item1);
+		var item2 = xmldoc.getNextNode(item1);
+		gs.info(item2);
+
+        var helper = new XMLHelper(responseBody);
+        var obj = helper.toObject();
+
+        //set tree level you want to loop over
+        var mytree = obj['channel'].item;
+
+        //put each data item on its own row with all keys
+        data = mytree;
+		
+        var keys = Object.keys(data);
+		
+        keys.forEach(function(key) {
+			var values = data[key];
+			// do stuff with "values"
+			gs.info(JSON.stringify(values));
+			
+			var rs = GlideRecord("x_snc_fuelwatch_fw_raw_data");
+			rs.initialize();
+			rs.setValue('address',key["address"]);
+			rs.insert();
+		});
+	},
+
+	type: 'FW_DataProcessing'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-11-24 10:08:22</sys_created_on>
+        <sys_id>2df54ee21b539150716ddca7b04bcb70</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>FW_DataProcessing</sys_name>
+        <sys_package display_value="FuelWatch" source="x_snc_fuelwatch">9ace467d1bd3d910716ddca7b04bcb05</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="FuelWatch">9ace467d1bd3d910716ddca7b04bcb05</sys_scope>
+        <sys_update_name>sys_script_include_2df54ee21b539150716ddca7b04bcb70</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-11-25 08:47:08</sys_updated_on>
+    </sys_script_include>
+</record_update>
